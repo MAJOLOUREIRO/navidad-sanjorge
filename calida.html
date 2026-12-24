@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Felices Fiestas de Desinfectadora San Jorge</title>
+<meta name="claude:search" content="Tarjeta de Navidad y Año Nuevo 2027 de Desinfectadora San Jorge. Un vidrio empañado se limpia y deja ver una casa luminosa con la mesa navideña lista para recibir a la familia.">
+<meta name="robots" content="noindex"><meta name="description" content="Hay una tarjeta para ustedes. Limpien el vidrio para verla."><link rel="canonical" href="https://majoloureiro.github.io/navidad-sanjorge/calida"><meta property="og:type" content="website"><meta property="og:locale" content="es_AR"><meta property="og:title" content="Felices Fiestas de Desinfectadora San Jorge"><meta property="og:description" content="Hay una tarjeta para ustedes. Limpien el vidrio para verla."><meta property="og:url" content="https://majoloureiro.github.io/navidad-sanjorge/calida"><meta property="og:image" content="https://majoloureiro.github.io/navidad-sanjorge/vista-calida.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Casa con árbol de Navidad y mesa servida"><meta name="twitter:card" content="summary_large_image"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>@font-face{font-family:'Young Serif';font-weight:400;font-display:block;src:url(de140f31.woff2) format('woff2')}@font-face{font-family:'Figtree';font-weight:400;font-display:block;src:url(7bfd10a3.woff2) format('woff2')}@font-face{font-family:'Figtree';font-weight:600;font-display:block;src:url(4376f595.woff2) format('woff2')}
+*{box-sizing:border-box;min-width:0}html,body{margin:0;height:100%;overflow:hidden}
+button{font:600 16px/1.2 var(--ui);border:0;border-radius:999px;min-height:48px;padding:12px 28px;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#abrir{position:fixed;left:50%;bottom:calc(5svh + env(safe-area-inset-bottom,0px));translate:-50% 0;z-index:30;white-space:nowrap;transition:opacity .3s}
+.open #abrir{opacity:0;visibility:hidden}
+#cerrar{position:fixed;top:10px;right:10px;z-index:40;width:1px;height:1px;min-height:0;padding:0;overflow:hidden;clip-path:inset(50%)}#cerrar:focus-visible{width:auto;height:auto;clip-path:none;padding:10px 18px}
+[hidden]{display:none!important}
+
+:root{color-scheme:light}
+#esc{position:fixed;inset:0;overflow:hidden}
+#cua{position:absolute;left:0;top:0;overflow:hidden}
+#foto{position:absolute;display:block;max-width:none}
+#txt{position:absolute;text-align:center;z-index:8;opacity:0;visibility:hidden;transition:opacity 1s}.fin #txt{opacity:1;visibility:visible}
+#txt h1,#txt p{margin:0;text-wrap:balance}
+.logo{background:#fff;border-radius:12px;box-shadow:0 6px 18px #0005;display:block}
+#lfin{position:absolute;z-index:8;opacity:0;transition:opacity 1s .4s;padding:7px 12px}.fin #lfin{opacity:1}
+
+:root{--ui:Figtree,system-ui,sans-serif}body{background:#dcb580;color:#3a2110;font-family:var(--ui)}
+#cua{background:linear-gradient(#d3a76c,#d9b07a)}
+body:not(.ancha) #foto{-webkit-mask:linear-gradient(#0000,#000 9%);mask:linear-gradient(#0000,#000 9%)}
+#vidrio{position:fixed;inset:0;width:100%;height:100%;z-index:10;cursor:pointer;touch-action:none}.listo #vidrio{pointer-events:none}
+#tapa{position:fixed;inset:0;z-index:12;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4svh;padding-bottom:12svh;pointer-events:none;transition:opacity .5s;text-align:center}.open #tapa{opacity:0}
+#tapa img{height:min(43svh,86vw);padding:20px 28px;border-radius:20px}#nombre{font:400 clamp(24px,7vw,38px)/1.15 'Young Serif',serif;color:#fff;text-shadow:0 2px 12px #6b3c10}
+#txt h1{font:400 min(8.1vw,4.7svh)/1.1 'Young Serif',serif;margin-bottom:1.1svh}#txt p{font-size:clamp(14px,min(4vw,2.25svh),19px);line-height:1.34;margin-bottom:.7svh}#para{font-weight:600;color:#8c1d16}
+.ancha #txt{text-align:left}.ancha #txt h1{font-size:min(4.4vw,8svh);margin-bottom:3svh}.ancha #txt p{font-size:clamp(17px,1.6vw,24px);margin-bottom:1.6svh}.ancha body,body.ancha{background:#fbf3e6}
+#abrir{background:#fff;color:#8c1d16;box-shadow:0 6px 20px #6b3c1080}
+</style></head><body>
+<div id="esc"><div id="cua"><img id="foto" src="8b3ceff0.webp" alt="Casa luminosa con árbol de Navidad, puertas abiertas al jardín y la mesa servida con pan dulce y cerezas"></div>
+<section id="txt"><h1>Feliz Navidad y&nbsp;muy&nbsp;buen&nbsp;2027</h1><p id="para"></p><p>Gracias por confiarnos el cuidado de sus espacios.</p><p>Que esta noche encuentre la casa limpia, tranquila y llena de la gente que quieren.</p></section>
+<img id="lfin" class="logo" src="0c00bc1d.webp" alt="Desinfectadora San Jorge, fumigaciones garantizadas"></div>
+<canvas id="vidrio" aria-hidden="true"></canvas>
+<div id="tapa"><img class="logo" src="0c00bc1d.webp" alt=""><div id="nombre"></div></div>
+<button id="abrir">Limpiar el vidrio</button><button id="cerrar">Empañar otra vez</button>
+<script>{
+const TOT=3.6,VACIO='Felices Fiestas';
+const $=i=>document.getElementById(i),B=document.body,rs=document.documentElement.style,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),mix=(a,b,t)=>a+(b-a)*t,io=x=>x*x*(3-2*x),out=x=>1-Math.pow(1-x,3),pr=(a,b)=>cl((time-a)/(b-a));
+function guest(){let h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(!h)return '';const m=/^p-((?:[0-9a-f]{2})+)$/.exec(h);
+  if(m)try{return new TextDecoder().decode(Uint8Array.from(m[1].match(/../g),x=>parseInt(x,16))).slice(0,60)}catch(e){return ''}
+  return h.split('-').filter(Boolean).map(w=>w[0].toUpperCase()+w.slice(1)).join(' ').slice(0,60)}
+let open=false,time=0,clock=0,halt=false,W=0,H=0,wide=false,last=0;
+function names(){const n=guest();$('nombre').textContent=n?'Para '+n:VACIO;$('para').textContent=n?n+',':'';$('para').hidden=!n}
+function toggle(v){open=v;time=v&&still?TOT:0;B.classList.toggle('open',v);if(typeof reset==='function')reset(v);frame(0)}
+function loop(t){if(halt)return;const dt=Math.min(.05,(t-last)/1000||0);last=t;frame(dt);requestAnimationFrame(loop)}
+const arranca=async()=>{names();addEventListener('hashchange',names);$('abrir').onclick=()=>toggle(true);$('cerrar').onclick=()=>toggle(false);try{await document.fonts.ready}catch(e){}await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));size();addEventListener('resize',()=>{size();frame(0)});requestAnimationFrame(loop);self.__m={stop(){halt=true},frame,toggle}};
+
+const v=$('vidrio'),x=v.getContext('2d');let D=1,Q=[],gotas=[];
+const niebla=document.createElement('canvas');
+function size(){W=innerWidth;H=innerHeight;wide=W>=H;B.classList.toggle('ancha',wide);const c=$('cua').style,f=$('foto').style,t=$('txt').style,l=$('lfin').style,R=$('foto').naturalHeight/$('foto').naturalWidth;
+  if(wide){const w=Math.min(H*.74,W*.46);c.width=w+'px';c.height=H+'px';const fw=Math.max(w,H/R);f.width=fw+'px';f.left=(w-fw)/2+'px';f.top=(H-fw*R)*.8+'px';t.left=w+W*.05+'px';t.right=W*.05+'px';t.top=H*.13+'px';l.left=w+W*.05+'px';l.right='auto';l.bottom=H*.08+'px';l.height=H*.32+'px'}
+  else{c.width=W+'px';c.height=H+'px';const fw=Math.max(W,H*.84/R),fh=fw*R,top=Math.min(H*.12,H*1.02-fh*.86);f.width=fw+'px';f.left=(W-fw)*.35+'px';f.top=top+'px';t.left=t.right=W*.07+'px';t.top=H*.026+'px';l.left='auto';l.right=W*.05+'px';l.bottom=H*.03+'px';l.height=H*.22+'px'}
+  D=Math.min(devicePixelRatio||1,2);v.width=W*D;v.height=H*D;
+  /* vapor: la foto muy desenfocada, aclarada y con gotitas */
+  const s=document.createElement('canvas'),g=s.getContext('2d');s.width=18;s.height=Math.max(8,Math.round(18*H/W));const im=$('foto');g.fillStyle='#d6ab70';g.fillRect(0,0,99,99);const iw=18,ih=18*R;g.drawImage(im,0,(s.height-ih)*.7,iw,ih);
+  niebla.width=v.width;niebla.height=v.height;const n=niebla.getContext('2d');n.imageSmoothingQuality='high';n.drawImage(s,0,0,niebla.width,niebla.height);n.fillStyle='rgba(255,247,236,.42)';n.fillRect(0,0,niebla.width,niebla.height);
+  n.scale(D,D);let seed=7;const r=()=>(seed=seed*16807%2147483647)/2147483647;
+  for(let i=0;i<W*H/900;i++){const a=r()*W,b=r()*H,q=.6+r()*r()*4.2;const k=n.createRadialGradient(a-q*.3,b-q*.4,0,a,b,q);k.addColorStop(0,'rgba(255,255,255,.75)');k.addColorStop(.6,'rgba(255,255,255,.12)');k.addColorStop(1,'rgba(110,64,22,.28)');n.fillStyle=k;n.beginPath();n.arc(a,b,q,0,7);n.fill()}
+  gotas=[];for(let i=0;i<7;i++)gotas.push({x:W*(.08+.84*r()),y:-r()*H*1.4,v:H*(.05+r()*.08),r:2.4+r()*2});Q=[];hecho=0;v.style.opacity=1}
+let hecho=0;const camino=u=>{const n=5,k=u*n,i=Math.min(n-1,k|0),f=io(k-i),y0=H*(-.02+i/n*1.02),y1=H*(-.02+(i+1)/n*1.02);return[mix(-W*.08,W*1.08,i%2?1-f:f),mix(y0,y1,f)+Math.sin(f*3.14)*H*.05]};
+function reset(on){if(!on){size();B.classList.remove('fin','listo')}}
+function trapo(a,b,R){for(let i=0;i<9;i++){const t=i/9;Q.push([mix(a[0],b[0],t),mix(a[1],b[1],t),R])}}
+let ant=null;function frame(dt){clock+=dt;if(open)time=Math.min(TOT+1,time+dt);const u=pr(.15,2.35);
+  if(open&&u>hecho){const n=Math.ceil((u-hecho)/.006);for(let i=1;i<=n;i++){const p=camino(hecho+(u-hecho)*i/n);Q.push([p[0],p[1],H*.165])}hecho=u}
+  if(time>2)B.classList.add('fin');if(time>=TOT)B.classList.add('listo');if(!open)B.classList.remove('fin','listo');
+  v.style.opacity=1-io(pr(2.3,3.2));if(time>3.3)return;
+  if(!open)for(const g of gotas){g.y+=g.v*dt*(.5+.5*Math.sin(clock*.8+g.x));if(g.y>H+20)g.y=-20}
+  x.setTransform(1,0,0,1,0,0);x.globalCompositeOperation='source-over';if(!limpio){limpio=document.createElement('canvas')}if(limpio.width!==v.width||limpio.height!==v.height||(!open&&!Q.length&&!ant)){limpio.width=v.width;limpio.height=v.height}
+  const m=limpio.getContext('2d');m.setTransform(D,0,0,D,0,0);for(const[a,b,R]of Q){const k=m.createRadialGradient(a,b,R*.55,a,b,R);k.addColorStop(0,'#000');k.addColorStop(1,'#0000');m.fillStyle=k;m.fillRect(a-R,b-R,R*2,R*2)}Q=[];
+  if(!open)for(const g of gotas){if(g.y<0)continue;m.fillStyle='rgba(0,0,0,.09)';m.beginPath();m.arc(g.x+Math.sin(g.y*.03+g.x)*2,g.y,g.r,0,7);m.fill()}
+  x.clearRect(0,0,v.width,v.height);x.drawImage(niebla,0,0);x.globalCompositeOperation='destination-out';x.drawImage(limpio,0,0);x.globalCompositeOperation='source-over';x.setTransform(D,0,0,D,0,0);
+  if(!open)for(const g of gotas){if(g.y<0)continue;x.fillStyle='rgba(255,255,255,.8)';x.beginPath();x.arc(g.x+Math.sin(g.y*.03+g.x)*2,g.y,g.r,0,7);x.fill()}}
+let limpio=null;v.onpointermove=e=>{if(!open&&e.buttons){const p=[e.clientX,e.clientY];if(ant)trapo(ant,p,34);ant=p}};v.onpointerup=()=>{if(!open)toggle(true);ant=null};$('esc').onclick=()=>{if(time>=TOT)toggle(false)};
+arranca();
+}</script></body></html>
