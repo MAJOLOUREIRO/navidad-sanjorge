@@ -57,6 +57,7 @@ function size(){W=innerWidth;H=innerHeight;wide=W>=H;B.classList.toggle('ancha',
   cw=wide?Math.min(H*.74,W*.48):W;c.width=cw+'px';c.height=H+'px';const fw=Math.max(cw,H/R),fh=fw*R,fx=(cw-fw)*.5,fy=(H-fh)*.6;f.width=fw+'px';f.left=fx+'px';f.top=fy+'px';px=fx+fw*.503;py=fy+fh*.606;pw=fw*.72;
   $('campana').style.width=pw*.97+'px';$('pan').style.width=pw*.4+'px';$('hormiga').style.width=pw*.33+'px';$('s1').style.cssText=`left:${px-pw*.44}px;top:${py-pw*.075}px;width:${pw*.88}px;height:${pw*.12}px`;$('globo').style.fontSize=pw*.085+'px';
   const lh=Math.min(H*.3,py-pw*.7-H*.1);$('tapa').style.top=H*.035+'px';$('tapa').querySelector('img').style.height=lh+'px';
+  $('abrir').style.left=wide?cw/2+'px':'50%';
   if(wide){t.left=cw+W*.05+'px';t.right=W*.04+'px';t.top=H*.13+'px';l.left=cw+W*.05+'px';l.bottom=H*.08+'px';l.height=H*.32+'px';l.translate='0'}
   else{t.left=t.right=W*.06+'px';t.top=H*.035+'px';l.left='50%';l.translate='-50% 0';l.bottom=H*.022+'px';l.height=H*.215+'px'}}
 const pon=(i,x,y,e='')=>{const o=$(i);o.style.transform=`translate(${x-o.offsetWidth/2}px,${y-o.offsetHeight}px) ${e}`};
